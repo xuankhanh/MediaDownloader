@@ -101,7 +101,7 @@ PC. The app keeps them while it is open, uses them for that site only, and delet
 
 ## Free trial
 
-Try everything free for **30 days**, no key needed and nothing limited. The status bar shows how many days are left.
+The status bar shows how many free days are left.
 After that, K-Media Downloader still reads links, but downloading (videos, music, pictures, subtitles, thumbnails and chats) needs
 a license key, and so do the Tools that work on a file on your PC (Make from speech, the summary, the Frame extractor,
 Separate voice, music and sound effects, Dub into another language, and Movie recap). Saving the subtitles a file on your PC already has stays free.

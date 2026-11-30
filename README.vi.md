@@ -93,7 +93,7 @@ Bài đăng và video chỉ xem được khi đăng nhập (chỉ thành viên, 
 
 ## Dùng thử miễn phí
 
-Dùng thử mọi tính năng miễn phí trong **30 ngày**, không cần khóa và không bị giới hạn gì. Thanh trạng thái cho biết còn bao nhiêu ngày.
+Thanh trạng thái cho biết còn bao nhiêu ngày miễn phí.
 Sau đó, K-Media Downloader vẫn đọc được liên kết, nhưng việc tải (video, nhạc, ảnh, phụ đề, ảnh bìa và chat) cần
 một khóa bản quyền, các công cụ xử lý tệp trong máy cũng vậy (Tạo từ giọng nói, tóm tắt, Tách hình từ video,
 Tách giọng nói, nhạc nền và hiệu ứng âm thanh, Lồng tiếng sang ngôn ngữ khác và Tóm tắt phim). Lưu phụ đề đã có sẵn trong một tệp trên máy vẫn miễn phí.
