@@ -135,4 +135,4 @@ THIRD-PARTY-NOTICES.txt trong thư mục cài đặt ứng dụng. FFmpeg là b�
 - **Điện thoại:** +84 985 884 764
 - [Chính sách quyền riêng tư](https://github.com/xuankhanh/MediaDownloader/blob/main/PRIVACY.md), gồm cách xóa dữ liệu của bạn
 
-© 2026 Truong Xuan Khanh. Bảo lưu mọi quyền.
+© 2026 Trương Xuân Khánh. Bảo lưu mọi quyền.

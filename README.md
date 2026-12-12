@@ -157,4 +157,4 @@ to for Windows.
 - **Phone:** +84 985 884 764
 - [Privacy policy](https://github.com/xuankhanh/MediaDownloader/blob/main/PRIVACY.md), including how to delete your data
 
-© 2026 Truong Xuan Khanh. All rights reserved.
+© 2026 Trương Xuân Khánh. All rights reserved.
