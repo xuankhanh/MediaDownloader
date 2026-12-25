@@ -1,0 +1,326 @@
+{
+ "version": 1,
+ "license": "CC0-1.0",
+ "tracks": [
+  {
+   "file": "advertime.mp3",
+   "title": "Advertime",
+   "by": "Rafael Krux",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801551,
+   "sha256": "08a2b076b0bc4b7519ce7ced3b26148013e8412ea6578ce53d87f49d9eab3ada",
+   "source": "https://freepd.com/music/Advertime.mp3"
+  },
+  {
+   "file": "and-just-like-that.mp3",
+   "title": "And Just Like That",
+   "by": "Bryan Teoh",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801559,
+   "sha256": "e482f7e15047caab35d2a15d8b44e9f3efb888a5a9ac3cc0e59536ebdf6327b2",
+   "source": "https://freepd.com/music/And%20Just%20Like%20That.mp3"
+  },
+  {
+   "file": "happy-whistling-ukulele.mp3",
+   "title": "Happy Whistling Ukulele",
+   "by": "Rafael Krux",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801565,
+   "sha256": "7e8bb3f3dfb4bf005eba34c133707d5bc5d94923227fd9c95f63d558875cbed3",
+   "source": "https://freepd.com/music/Happy%20Whistling%20Ukulele.mp3"
+  },
+  {
+   "file": "ukulele-song.mp3",
+   "title": "Ukulele Song",
+   "by": "Rafael Krux",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801554,
+   "sha256": "cf10f0bcc1a20eb5fa824fee0470109334fc6d95331f8d1549f168806f2646cb",
+   "source": "https://freepd.com/music/Ukulele%20Song.mp3"
+  },
+  {
+   "file": "pickled-pink.mp3",
+   "title": "Pickled Pink",
+   "by": "Kevin MacLeod",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801556,
+   "sha256": "f8d3f502608413cf9246eb4bdd9f5ddd52e5ac6a6d9ce1dfaa6a1efb3a15e58b",
+   "source": "https://freepd.com/music/Pickled%20Pink.mp3"
+  },
+  {
+   "file": "inspiration.mp3",
+   "title": "Inspiration",
+   "by": "Rafael Krux",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801553,
+   "sha256": "f060c1c926d152ce5086eb09ff7fed313eb85b27e52ac83ccb5f718fb3ba3077",
+   "source": "https://freepd.com/music/Inspiration.mp3"
+  },
+  {
+   "file": "funshine.mp3",
+   "title": "Funshine",
+   "by": "Kevin MacLeod",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801552,
+   "sha256": "90947001546edf28da80836bc3f8f2bcf0c1a20b4bd356c8adae1c104468a905",
+   "source": "https://freepd.com/music/Funshine.mp3"
+  },
+  {
+   "file": "city-sunshine.mp3",
+   "title": "City Sunshine",
+   "by": "Kevin MacLeod",
+   "mood": "cheerful",
+   "seconds": 90,
+   "bytes": 1801557,
+   "sha256": "28b7bb38991113aa1a0e8790777a39401fe772df818c716cb9b7d26b44cd89ec",
+   "source": "https://freepd.com/music/City%20Sunshine.mp3"
+  },
+  {
+   "file": "favorite.mp3",
+   "title": "Favorite",
+   "by": "Alexander Nakarada",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801557,
+   "sha256": "0ccc42aa26c24336b284d3dd40ae5198570646af0c2832f31bc93c4d940c47fb",
+   "source": "https://freepd.com/music/Favorite.mp3"
+  },
+  {
+   "file": "fireworks.mp3",
+   "title": "Fireworks",
+   "by": "Alexander Nakarada",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801558,
+   "sha256": "afb1b7be28621feb9484f09396be9e1653d62b0a65c9786dfe968c32f4306510",
+   "source": "https://freepd.com/music/Fireworks.mp3"
+  },
+  {
+   "file": "goodnightmare.mp3",
+   "title": "Goodnightmare",
+   "by": "Kevin MacLeod",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801557,
+   "sha256": "f11896bce36db32d792ec5f422ce8fe98069d8fd8d64ec80cc8f526d8e63dc8c",
+   "source": "https://freepd.com/music/Goodnightmare.mp3"
+  },
+  {
+   "file": "beat-one.mp3",
+   "title": "Beat One",
+   "by": "Kevin MacLeod",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801552,
+   "sha256": "5cb03c0356fa6581b0f8196dfc4a5cae680d1369f660a5811509d93fcaa601af",
+   "source": "https://freepd.com/music/Beat%20One.mp3"
+  },
+  {
+   "file": "arpent.mp3",
+   "title": "Arpent",
+   "by": "Kevin MacLeod",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801550,
+   "sha256": "3084d6b157645b608f4d99f3fc033c613eff561acf36c90d2dd329ebb92328c9",
+   "source": "https://freepd.com/music/Arpent.mp3"
+  },
+  {
+   "file": "hippety-hop.mp3",
+   "title": "Hippety Hop",
+   "by": "Alexander Nakarada",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801560,
+   "sha256": "6fb0cb21dd483890a00ec9d21d6489915fe4e1c7484e798b581c39bd161ca228",
+   "source": "https://freepd.com/music/Hippety%20Hop.mp3"
+  },
+  {
+   "file": "funky-energy-loop.mp3",
+   "title": "Funky Energy Loop",
+   "by": "Kevin MacLeod",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801561,
+   "sha256": "f07252a0b3413ea00fc026311b16b070352c350578de449fb6f67a57a1fd3e20",
+   "source": "https://freepd.com/music/Funky%20Energy%20Loop.mp3"
+  },
+  {
+   "file": "hold-on-a-sec.mp3",
+   "title": "Hold on a Sec",
+   "by": "Bryan Teoh",
+   "mood": "modern",
+   "seconds": 90,
+   "bytes": 1801554,
+   "sha256": "16c2160fbcdcf07a3f5c0f4005d6f27275ecbbd50aaa980ac7423d847a197a19",
+   "source": "https://freepd.com/music/Hold%20on%20a%20Sec.mp3"
+  },
+  {
+   "file": "champ-de-tournesol.mp3",
+   "title": "Champ de tournesol",
+   "by": "Komiku",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801555,
+   "sha256": "b8a0b3ff5966c3889b6e8fa6df92f9f072870e49e2a381c9eddca7290cddeb9e",
+   "source": "https://freepd.com/music/Champ%20de%20tournesol.mp3"
+  },
+  {
+   "file": "la-citadelle.mp3",
+   "title": "La Citadelle",
+   "by": "Komiku",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801549,
+   "sha256": "0c1285b37eac3ae825c7be7078a09cd7e388ce542c7e249f27997d5f3634061c",
+   "source": "https://freepd.com/music/La%20Citadelle.mp3"
+  },
+  {
+   "file": "pond.mp3",
+   "title": "Pond",
+   "by": "Rafael Krux",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801546,
+   "sha256": "6bc52e9ac05acee118ebb911831e013ccae4e2d96f7c6cf0ceef8a9ea68d3d9b",
+   "source": "https://freepd.com/music/Pond.mp3"
+  },
+  {
+   "file": "river-meditation.mp3",
+   "title": "River Meditation",
+   "by": "Jason Shaw",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801557,
+   "sha256": "4559230bd043f19e353b0a9367af9e63923b2107cd9eb44f9cc5d026b659ce05",
+   "source": "https://freepd.com/music/River%20Meditation.mp3"
+  },
+  {
+   "file": "wisdom-in-the-sun.mp3",
+   "title": "Wisdom in the Sun",
+   "by": "Kevin MacLeod",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801561,
+   "sha256": "225ee46652ada8a143d7f8964f63bff1a3c5d94a52f58ffce5c06ab98dc257b0",
+   "source": "https://freepd.com/music/Wisdom%20in%20the%20Sun.mp3"
+  },
+  {
+   "file": "relaxing-ballad.mp3",
+   "title": "Relaxing Ballad",
+   "by": "Alexander Nakarada",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801564,
+   "sha256": "34508b4f2e6a7825655b9e08abbd3b00eab602ac11abc0206ff80a15ab29bfc5",
+   "source": "https://freepd.com/music/Relaxing%20Ballad.mp3"
+  },
+  {
+   "file": "slice-of-life.mp3",
+   "title": "Slice of Life",
+   "by": "Bryan Teoh",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801554,
+   "sha256": "3c78c0dbd02995780a3f0a57c1c538c41a5c251d6dca0f2c7bb8b4651ced60be",
+   "source": "https://freepd.com/music/Slice%20of%20Life.mp3"
+  },
+  {
+   "file": "lovely-piano-song.mp3",
+   "title": "Lovely Piano Song",
+   "by": "Rafael Krux",
+   "mood": "calm",
+   "seconds": 90,
+   "bytes": 1801559,
+   "sha256": "9c0525283f0c1d4ee9357db8b8d9708c95572015d3073089f20a5fc49a19b3f1",
+   "source": "https://freepd.com/music/Lovely%20Piano%20Song.mp3"
+  },
+  {
+   "file": "busybody.mp3",
+   "title": "Busybody",
+   "by": "Bryan Teoh",
+   "mood": "funny",
+   "seconds": 86,
+   "bytes": 1721092,
+   "sha256": "91ccd5293977d1e03d894d626d221778233befe9d152e53af0bc12e9b7492d3d",
+   "source": "https://freepd.com/music/Busybody.mp3"
+  },
+  {
+   "file": "going-bananas.mp3",
+   "title": "Going Bananas",
+   "by": "Bryan Teoh",
+   "mood": "funny",
+   "seconds": 90,
+   "bytes": 1801554,
+   "sha256": "49b37e81c797d87e717ffe76cd49446a9b34df3bc9ba0458088543c3a7ae7a19",
+   "source": "https://freepd.com/music/Going%20Bananas.mp3"
+  },
+  {
+   "file": "hopeful.mp3",
+   "title": "Hopeful",
+   "by": "Rafael Krux",
+   "mood": "funny",
+   "seconds": 90,
+   "bytes": 1801549,
+   "sha256": "8cee41f59f5158707fc3f13db2d57ef12d99ab712d38db4f4b32ee96b61f51f4",
+   "source": "https://freepd.com/music/Hopeful.mp3"
+  },
+  {
+   "file": "silly-boy.mp3",
+   "title": "Silly Boy",
+   "by": "Rafael Krux",
+   "mood": "funny",
+   "seconds": 90,
+   "bytes": 1801551,
+   "sha256": "5bfd7c22557ef313ce96ee58300815a5481a120eea15b7849b97f9ae71027051",
+   "source": "https://freepd.com/music/Silly%20Boy.mp3"
+  },
+  {
+   "file": "rush.mp3",
+   "title": "Rush",
+   "by": "Rafael Krux",
+   "mood": "funny",
+   "seconds": 90,
+   "bytes": 1801546,
+   "sha256": "444967d500d5e4de9808545e116e4b86eb2d997215a29c7c7b08e35c181e1605",
+   "source": "https://freepd.com/music/Rush.mp3"
+  },
+  {
+   "file": "managing-mischief.mp3",
+   "title": "Managing Mischief",
+   "by": "Bryan Teoh",
+   "mood": "funny",
+   "seconds": 90,
+   "bytes": 1801558,
+   "sha256": "1cb0aeb3ceb719f584d2c6ee61c01fd7928d14790dce04b4182d777bb020293a",
+   "source": "https://freepd.com/music/Managing%20Mischief.mp3"
+  },
+  {
+   "file": "llama-in-pajama.mp3",
+   "title": "Llama in Pajama",
+   "by": "Rafael Krux",
+   "mood": "funny",
+   "seconds": 90,
+   "bytes": 1801557,
+   "sha256": "06ce7a8c4b8cac5c6adad49e34a080133331270c8678a90f97bf370fce66714f",
+   "source": "https://freepd.com/music/Llama%20in%20Pajama.mp3"
+  },
+  {
+   "file": "foam-rubber.mp3",
+   "title": "Foam Rubber",
+   "by": "Alexander Nakarada",
+   "mood": "funny",
+   "seconds": 90,
+   "bytes": 1801560,
+   "sha256": "640af998b76c1a01ebd07b1ded95bf03671b39189b34610d2a9bd6e74e89c05c",
+   "source": "https://freepd.com/music/Foam%20Rubber.mp3"
+  }
+ ]
+}
