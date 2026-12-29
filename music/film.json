@@ -1,0 +1,366 @@
+{
+ "version": 1,
+ "license": "CC0-1.0",
+ "tracks": [
+  {
+   "file": "final-step.mp3",
+   "title": "Final Step",
+   "by": "Rafael Krux",
+   "mood": "tense",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "64b8892fdd4470f6c259ca6a83d070769b02f99b5c983148d1dc17d5b8ed962c",
+   "source": "https://freepd.com/music/Final%20Step.mp3"
+  },
+  {
+   "file": "driving-concern.mp3",
+   "title": "Driving Concern",
+   "by": "Kevin MacLeod",
+   "mood": "tense",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "f2caf81eae8237fc80bd32d7fb397ad810ceded3cb1256e88e901091bc6e59d6",
+   "source": "https://freepd.com/music/Driving%20Concern.mp3"
+  },
+  {
+   "file": "find-them.mp3",
+   "title": "Find Them",
+   "by": "Alexander Nakarada",
+   "mood": "tense",
+   "seconds": 90,
+   "bytes": 1902369,
+   "sha256": "0da3e0aa0b9a37222953d37ead840f106dc77d0e50548a55b9782733e1ec8878",
+   "source": "https://freepd.com/music/Find%20Them.mp3"
+  },
+  {
+   "file": "behind-enemy-lines.mp3",
+   "title": "Behind Enemy Lines",
+   "by": "",
+   "mood": "tense",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "2834d29782a5e93b26756cc6c7df8b6ca6def333d2e95f8d7a698cc2ec782e12",
+   "source": "https://freepd.com/music/Behind%20Enemy%20Lines.mp3"
+  },
+  {
+   "file": "night-vigil.mp3",
+   "title": "Night Vigil",
+   "by": "Kevin MacLeod",
+   "mood": "tense",
+   "seconds": 90,
+   "bytes": 2194858,
+   "sha256": "20154a429f50c99aac109117f372a056d8e761b70e84b5cd4ea1b97855c7b08a",
+   "source": "https://freepd.com/music/Night%20Vigil.mp3"
+  },
+  {
+   "file": "guerilla-tactics.mp3",
+   "title": "Guerilla Tactics",
+   "by": "",
+   "mood": "tense",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "b7c9cf8eb5bb26e96dd1847ce98bbdf48c7ecebf841eb2728e802559de43490f",
+   "source": "https://freepd.com/music/Guerilla%20Tactics.mp3"
+  },
+  {
+   "file": "hidden-truth.mp3",
+   "title": "Hidden Truth",
+   "by": "Rafael Krux",
+   "mood": "mystery",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "41c773f62ef8d9bafbecb7ea83302274f3f892886e976b2cda652a859bd1924f",
+   "source": "https://freepd.com/music/Hidden%20Truth.mp3"
+  },
+  {
+   "file": "asking-questions.mp3",
+   "title": "Asking Questions",
+   "by": "Rafael Krux",
+   "mood": "mystery",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "9dbe4dbb6fbfbb7ad68bc8e72e629625dc12333e025a7682e56ce97325f16779",
+   "source": "https://freepd.com/music/Asking%20Questions.mp3"
+  },
+  {
+   "file": "patron-saint-of-heists.mp3",
+   "title": "Patron Saint of Heists",
+   "by": "Bryan Teoh",
+   "mood": "mystery",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "31737a3f5583f2251868bdcf632541088dc5fe044ab86adc6c3755628fd54390",
+   "source": "https://freepd.com/music/Patron%20Saint%20of%20Heists.mp3"
+  },
+  {
+   "file": "mysterious-lights.mp3",
+   "title": "Mysterious Lights",
+   "by": "Bryan Teoh",
+   "mood": "mystery",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "3f60acaa3af484f5f389ae56f8bb326d7b4a6fd25fb5dd0c5899de4143eade70",
+   "source": "https://freepd.com/music/Mysterious%20Lights.mp3"
+  },
+  {
+   "file": "satin-danger.mp3",
+   "title": "Satin Danger",
+   "by": "Kevin MacLeod",
+   "mood": "mystery",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "1314e709533323f3dba3c5f6520fca44b94f1b8c5db55baae78b05baff2c65f4",
+   "source": "https://freepd.com/music/Satin%20Danger.mp3"
+  },
+  {
+   "file": "the-abyss.mp3",
+   "title": "The Abyss",
+   "by": "Alexander Nakarada",
+   "mood": "mystery",
+   "seconds": 90,
+   "bytes": 2536938,
+   "sha256": "a9daa82b677a7774829d4daf46ca4cdb358320471634eb0fe249fdbf1bcd294e",
+   "source": "https://freepd.com/music/The%20Abyss.mp3"
+  },
+  {
+   "file": "action-strike.mp3",
+   "title": "Action Strike",
+   "by": "",
+   "mood": "action",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "c17c885284715a22a2a097bde442fe52bcf24f3e479cfa58218aaab9771d6179",
+   "source": "https://freepd.com/music/Action%20Strike.mp3"
+  },
+  {
+   "file": "epic-boss-battle.mp3",
+   "title": "Epic Boss Battle",
+   "by": "",
+   "mood": "action",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "87ad54306bd5e15d05279acace8dda06c536812ec03a1a73776df8700a9d0e0e",
+   "source": "https://freepd.com/music/Epic%20Boss%20Battle.mp3"
+  },
+  {
+   "file": "hit-n-smash.mp3",
+   "title": "Hit n Smash",
+   "by": "",
+   "mood": "action",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "5204cf843cfe5bad9d31de7f38d2a6163e3c1253d595b7b594e02548ae6695f3",
+   "source": "https://freepd.com/music/Hit%20n%20Smash.mp3"
+  },
+  {
+   "file": "the-enemy.mp3",
+   "title": "The Enemy",
+   "by": "Alexander Nakarada",
+   "mood": "action",
+   "seconds": 90,
+   "bytes": 2536938,
+   "sha256": "5667dac4a353532704d2ab5067da48b00e1268dd7f42fb4d5bba42f2532a8f87",
+   "source": "https://freepd.com/music/The%20Enemy.mp3"
+  },
+  {
+   "file": "battle-ready.mp3",
+   "title": "Battle Ready",
+   "by": "",
+   "mood": "action",
+   "seconds": 77,
+   "bytes": 1540747,
+   "sha256": "70a88d5ab5639b2ec9afdcfea72b11f09f2164c4ae6ae05179589d1f04ff3fb0",
+   "source": "https://freepd.com/music/Battle%20Ready.mp3"
+  },
+  {
+   "file": "release-the-hybrids.mp3",
+   "title": "Release the Hybrids",
+   "by": "",
+   "mood": "action",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "760b1f8a9d541f3f1d687100cec16d6e3bf70a247ea3114c0bce5207f7c34626",
+   "source": "https://freepd.com/music/Release%20the%20Hybrids.mp3"
+  },
+  {
+   "file": "go-on-without-me.mp3",
+   "title": "Go On Without Me",
+   "by": "Bryan Teoh",
+   "mood": "sad",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "ae64168d127c078445258183fef2833f6d10270950e93ecc1665871863e4f22f",
+   "source": "https://freepd.com/music/Go%20On%20Without%20Me.mp3"
+  },
+  {
+   "file": "dreams-of-vain.mp3",
+   "title": "Dreams of Vain",
+   "by": "Rafael Krux",
+   "mood": "sad",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "64d2e6a17646741096e00f5472f2baf94d0d10afbe4dc800a263abe75064a560",
+   "source": "https://freepd.com/music/Dreams%20of%20Vain.mp3"
+  },
+  {
+   "file": "burts-requiem.mp3",
+   "title": "Burt's Requiem",
+   "by": "Alexander Nakarada",
+   "mood": "sad",
+   "seconds": 90,
+   "bytes": 2536938,
+   "sha256": "ed3afbe2f350b8454bac472281641972481d76839fc385e76d964f6f4af8f1cc",
+   "source": "https://freepd.com/music/Burt%27s%20Requiem.mp3"
+  },
+  {
+   "file": "nostalgic-piano.mp3",
+   "title": "Nostalgic Piano",
+   "by": "",
+   "mood": "sad",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "0ae3625c4d7327e1bc50e382dcc027f1dd5f415c2a5e0f085768de943018594c",
+   "source": "https://freepd.com/music/Nostalgic%20Piano.mp3"
+  },
+  {
+   "file": "isolation-waltz.mp3",
+   "title": "Isolation Waltz",
+   "by": "Bryan Teoh",
+   "mood": "sad",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "bbe2272029739f729fdcdad05d8695b0a4d5395e189be5e41709514de1fcf523",
+   "source": "https://freepd.com/music/Isolation%20Waltz.mp3"
+  },
+  {
+   "file": "cold-journey.mp3",
+   "title": "Cold Journey",
+   "by": "Alexander Nakarada",
+   "mood": "sad",
+   "seconds": 90,
+   "bytes": 2536938,
+   "sha256": "749dca7ae2a841967dd109cf270a4185944f29b3eb4689ba1b1f2cacfa64c491",
+   "source": "https://freepd.com/music/Cold%20Journey.mp3"
+  },
+  {
+   "file": "romantic-inspiration.mp3",
+   "title": "Romantic Inspiration",
+   "by": "",
+   "mood": "romantic",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "09d370c69ff7e92809bd9628cdffa5fb457a2e2aff3fb382deede6673c9c23da",
+   "source": "https://freepd.com/music/Romantic%20Inspiration.mp3"
+  },
+  {
+   "file": "shining-stars.mp3",
+   "title": "Shining Stars",
+   "by": "",
+   "mood": "romantic",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "0b4eac3c8fac187f72be9a2e55be51f090f2c1a75d221c18c3daae37d71db82b",
+   "source": "https://freepd.com/music/Shining%20Stars.mp3"
+  },
+  {
+   "file": "landras-dream.mp3",
+   "title": "Landra's Dream",
+   "by": "Jason Shaw",
+   "mood": "romantic",
+   "seconds": 88,
+   "bytes": 1820360,
+   "sha256": "abc36acbd60d9190740302a46eae1cdee8c2b53190885d29b06161cf67936fc5",
+   "source": "https://freepd.com/music/Landra%27s%20Dream.mp3"
+  },
+  {
+   "file": "brothers-unite.mp3",
+   "title": "Brothers Unite",
+   "by": "Alexander Nakarada",
+   "mood": "romantic",
+   "seconds": 90,
+   "bytes": 1925090,
+   "sha256": "2d273d60d25ce3014aed100a629f4c37fd351c13e2861a4cd09b795ebc0338ad",
+   "source": "https://freepd.com/music/Brothers%20Unite.mp3"
+  },
+  {
+   "file": "night-in-venice.mp3",
+   "title": "Night in Venice",
+   "by": "Kevin MacLeod",
+   "mood": "romantic",
+   "seconds": 90,
+   "bytes": 2194858,
+   "sha256": "41b705f6f459dd551e79664ac543117f0c92c781a8db0575d698b00c93ae70a0",
+   "source": "https://freepd.com/music/Night%20in%20Venice.mp3"
+  },
+  {
+   "file": "horizon-flare.mp3",
+   "title": "Horizon Flare",
+   "by": "Alexander Nakarada",
+   "mood": "romantic",
+   "seconds": 90,
+   "bytes": 2473319,
+   "sha256": "4d0e20f0c794c324ae6b38d76932ca9b91ad2813dc5448d47c79e863de021f72",
+   "source": "https://freepd.com/music/Horizon%20Flare.mp3"
+  },
+  {
+   "file": "epic-blockbuster-2.mp3",
+   "title": "Epic Blockbuster 2",
+   "by": "Rafael Krux",
+   "mood": "epic",
+   "seconds": 90,
+   "bytes": 2282754,
+   "sha256": "b0be089fa31f31969a7d96022bf0269a45ffd4fbba857346425c2feb4ae9b389",
+   "source": "https://freepd.com/music/Epic%20Blockbuster%202.mp3"
+  },
+  {
+   "file": "emotional-blockbuster-2.mp3",
+   "title": "Emotional Blockbuster 2",
+   "by": "Rafael Krux",
+   "mood": "epic",
+   "seconds": 90,
+   "bytes": 2282754,
+   "sha256": "23ef20b701d98fc446832cb4a722e455bd0cfeb3ec336dca0263a6dc415e0720",
+   "source": "https://freepd.com/music/Emotional%20Blockbuster%202.mp3"
+  },
+  {
+   "file": "heroic-adventure.mp3",
+   "title": "Heroic Adventure",
+   "by": "",
+   "mood": "epic",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "5f9c5d0c4213c899356d086d562379397f92d8466a395a430cdc12d17102576c",
+   "source": "https://freepd.com/music/Heroic%20Adventure.mp3"
+  },
+  {
+   "file": "kings-trailer.mp3",
+   "title": "Kings Trailer",
+   "by": "",
+   "mood": "epic",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "9e2341f56370792588e8e7cf12d7c14720eed597fe5904a27679cbbd768b9764",
+   "source": "https://freepd.com/music/Kings%20Trailer.mp3"
+  },
+  {
+   "file": "rulers-of-our-lands.mp3",
+   "title": "Rulers of Our Lands",
+   "by": "Rafael Krux",
+   "mood": "epic",
+   "seconds": 90,
+   "bytes": 2282754,
+   "sha256": "4cb8e0d98e1ee7d7d21fb4ac0ed603615aca44cf709668c5309094622e1ef8d6",
+   "source": "https://freepd.com/music/Rulers%20of%20Our%20Lands.mp3"
+  },
+  {
+   "file": "overture.mp3",
+   "title": "Overture",
+   "by": "",
+   "mood": "epic",
+   "seconds": 90,
+   "bytes": 1801449,
+   "sha256": "5a766f7541a4f2b94f81854f98c6894e96cb2e477b0daee59db7b75595687ebb",
+   "source": "https://freepd.com/music/Overture.mp3"
+  }
+ ]
+}

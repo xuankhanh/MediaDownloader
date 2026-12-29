@@ -55,3 +55,73 @@ Every track was published on FreePD.com under [CC0 1.0](https://creativecommons.
 | [Managing Mischief](managing-mischief.mp3) | Bryan Teoh |
 | [Llama in Pajama](llama-in-pajama.mp3) | Rafael Krux |
 | [Foam Rubber](foam-rubber.mp3) | Alexander Nakarada |
+
+# Music for films
+
+The list is `film.json`. Same source, licence and changes as above.
+
+## Tense
+
+| Track | By |
+|---|---|
+| [Final Step](final-step.mp3) | Rafael Krux |
+| [Driving Concern](driving-concern.mp3) | Kevin MacLeod |
+| [Find Them](find-them.mp3) | Alexander Nakarada |
+| [Behind Enemy Lines](behind-enemy-lines.mp3) |  |
+| [Night Vigil](night-vigil.mp3) | Kevin MacLeod |
+| [Guerilla Tactics](guerilla-tactics.mp3) |  |
+
+## Mystery
+
+| Track | By |
+|---|---|
+| [Hidden Truth](hidden-truth.mp3) | Rafael Krux |
+| [Asking Questions](asking-questions.mp3) | Rafael Krux |
+| [Patron Saint of Heists](patron-saint-of-heists.mp3) | Bryan Teoh |
+| [Mysterious Lights](mysterious-lights.mp3) | Bryan Teoh |
+| [Satin Danger](satin-danger.mp3) | Kevin MacLeod |
+| [The Abyss](the-abyss.mp3) | Alexander Nakarada |
+
+## Action
+
+| Track | By |
+|---|---|
+| [Action Strike](action-strike.mp3) |  |
+| [Epic Boss Battle](epic-boss-battle.mp3) |  |
+| [Hit n Smash](hit-n-smash.mp3) |  |
+| [The Enemy](the-enemy.mp3) | Alexander Nakarada |
+| [Battle Ready](battle-ready.mp3) |  |
+| [Release the Hybrids](release-the-hybrids.mp3) |  |
+
+## Sad
+
+| Track | By |
+|---|---|
+| [Go On Without Me](go-on-without-me.mp3) | Bryan Teoh |
+| [Dreams of Vain](dreams-of-vain.mp3) | Rafael Krux |
+| [Burt's Requiem](burts-requiem.mp3) | Alexander Nakarada |
+| [Nostalgic Piano](nostalgic-piano.mp3) |  |
+| [Isolation Waltz](isolation-waltz.mp3) | Bryan Teoh |
+| [Cold Journey](cold-journey.mp3) | Alexander Nakarada |
+
+## Romantic
+
+| Track | By |
+|---|---|
+| [Romantic Inspiration](romantic-inspiration.mp3) |  |
+| [Shining Stars](shining-stars.mp3) |  |
+| [Landra's Dream](landras-dream.mp3) | Jason Shaw |
+| [Brothers Unite](brothers-unite.mp3) | Alexander Nakarada |
+| [Night in Venice](night-in-venice.mp3) | Kevin MacLeod |
+| [Horizon Flare](horizon-flare.mp3) | Alexander Nakarada |
+
+## Epic
+
+| Track | By |
+|---|---|
+| [Epic Blockbuster 2](epic-blockbuster-2.mp3) | Rafael Krux |
+| [Emotional Blockbuster 2](emotional-blockbuster-2.mp3) | Rafael Krux |
+| [Heroic Adventure](heroic-adventure.mp3) |  |
+| [Kings Trailer](kings-trailer.mp3) |  |
+| [Rulers of Our Lands](rulers-of-our-lands.mp3) | Rafael Krux |
+| [Overture](overture.mp3) |  |
