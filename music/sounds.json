@@ -1,0 +1,386 @@
+{
+ "version": 1,
+ "license": "CC0-1.0",
+ "tracks": [
+  {
+   "file": "sfx-ting-1.mp3",
+   "title": "Synthesized ting",
+   "by": "",
+   "mood": "ting",
+   "seconds": 1.4,
+   "bytes": 28845,
+   "sha256": "ab852f6c97b2d175fa0d1f213c1423c81a13f86bde578a01cb91675fea897db1",
+   "source": ""
+  },
+  {
+   "file": "sfx-ting-2.mp3",
+   "title": "Synthesized ting",
+   "by": "",
+   "mood": "ting",
+   "seconds": 1.2,
+   "bytes": 25005,
+   "sha256": "4ad3bdf6b8e1b5054a6cde4f152bf06bd3044b64917156b7298077bff0dde3df",
+   "source": ""
+  },
+  {
+   "file": "sfx-bell-1.mp3",
+   "title": "bell_01",
+   "by": "rubberduck",
+   "mood": "bell",
+   "seconds": 1.3,
+   "bytes": 26925,
+   "sha256": "708d746d85a3386d79c0ef505c1868697447ccf1785adb78082de2c16eda0121",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-bell-2.mp3",
+   "title": "bell_02",
+   "by": "rubberduck",
+   "mood": "bell",
+   "seconds": 0.5,
+   "bytes": 11565,
+   "sha256": "0b0ffe091a54eb0bf6f8023ea021f934349e9f06cb69fc191f56982ea6e2f57d",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-bell-3.mp3",
+   "title": "R09-11-Door Bell",
+   "by": "Red Library",
+   "mood": "bell",
+   "seconds": 3.4,
+   "bytes": 69645,
+   "sha256": "0f7be92236191d1ba1ec3c5239737969fbb6c01f4d346c1aab6462e905f74cfd",
+   "source": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+  },
+  {
+   "file": "sfx-whoosh-1.mp3",
+   "title": "Synthesized whoosh",
+   "by": "",
+   "mood": "whoosh",
+   "seconds": 0.5,
+   "bytes": 11565,
+   "sha256": "63664d679a45e0892e237e6b4da16db4d31ff830a9261ae2e6e0fc8c8baa0a34",
+   "source": ""
+  },
+  {
+   "file": "sfx-whoosh-2.mp3",
+   "title": "Synthesized whoosh",
+   "by": "",
+   "mood": "whoosh",
+   "seconds": 1.0,
+   "bytes": 21165,
+   "sha256": "8cbc80dcc133f89d943cc145ce6e4ae4f67c4427149a80de2e9d3aaab5d32100",
+   "source": ""
+  },
+  {
+   "file": "sfx-pop-1.mp3",
+   "title": "plop_01",
+   "by": "rubberduck",
+   "mood": "pop",
+   "seconds": 0.5,
+   "bytes": 11085,
+   "sha256": "8e18f1b0d483f8f6220246b18ad2ab60fb5170082f0b69ef8efa52ef9ba0f9d0",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-pop-2.mp3",
+   "title": "plop_02",
+   "by": "rubberduck",
+   "mood": "pop",
+   "seconds": 0.5,
+   "bytes": 11085,
+   "sha256": "78747c98710ed9787fa7bb30e286f23f87d118f1e63fbdf325621daabb3c2eec",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-boing-1.mp3",
+   "title": "spring_01",
+   "by": "rubberduck",
+   "mood": "boing",
+   "seconds": 1.2,
+   "bytes": 25965,
+   "sha256": "4e1db6766fd78ccc48c2ea9b64212c013267327460fc0b442d3e5b9bd7b382cb",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-boing-2.mp3",
+   "title": "spring_05",
+   "by": "rubberduck",
+   "mood": "boing",
+   "seconds": 0.6,
+   "bytes": 13485,
+   "sha256": "45eda5e5dbd8aef2368432abd69c33e0fb04b679de35ce85daec2b74c0da286a",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-click-1.mp3",
+   "title": "switch_01",
+   "by": "rubberduck",
+   "mood": "click",
+   "seconds": 0.5,
+   "bytes": 11085,
+   "sha256": "5a8ecab27bb3b22607742a27ce6193df28c4f2d32085ef47e05c121d4515286d",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-applause-1.mp3",
+   "title": "R02-06-Medium Crowd Applause",
+   "by": "Red Library",
+   "mood": "applause",
+   "seconds": 7,
+   "bytes": 141165,
+   "sha256": "20d82006c0d64d7c42c48b06d0e59139c025c75a6b0d11c9e6fd53045f682bba",
+   "source": "https://archive.org/details/Red_Library_Crowds_Applause"
+  },
+  {
+   "file": "sfx-applause-2.mp3",
+   "title": "R02-07-Steady Applause Medium Crowd",
+   "by": "Red Library",
+   "mood": "applause",
+   "seconds": 6.5,
+   "bytes": 131565,
+   "sha256": "2062f69bfaa6ba6c98aef3fcce9267c6c36f053acbdd93cdfe45a52351460f83",
+   "source": "https://archive.org/details/Red_Library_Crowds_Applause"
+  },
+  {
+   "file": "sfx-applause-3.mp3",
+   "title": "R08-26-Crowd Applauding",
+   "by": "Red Library",
+   "mood": "applause",
+   "seconds": 8,
+   "bytes": 161325,
+   "sha256": "25455183b4b2c8941636cb7b7f4eebad366ebd7708d0c79b62d533f21c0989cd",
+   "source": "https://archive.org/details/Red_Library_Crowds_Applause"
+  },
+  {
+   "file": "sfx-laugh-1.mp3",
+   "title": "R07-37-Men and Women Laughing Merrily",
+   "by": "Red Library",
+   "mood": "laugh",
+   "seconds": 8,
+   "bytes": 161325,
+   "sha256": "a6c47a0edeaec6dc82739145d0cf5d718fbd7deaa8be74d7202620ee38d68e21",
+   "source": "https://archive.org/details/Red_Library_Crowds_Mixed"
+  },
+  {
+   "file": "sfx-laugh-2.mp3",
+   "title": "R15-82-Men Laughing Heartily",
+   "by": "Red Library",
+   "mood": "laugh",
+   "seconds": 5.9,
+   "bytes": 119085,
+   "sha256": "bfc7c9485f724ffc4d0a4205d3a4e603f37ad71a1a17fed8d362d2da9ce9b374",
+   "source": "https://archive.org/details/Red_Library_Crowds_Men"
+  },
+  {
+   "file": "sfx-cheer-1.mp3",
+   "title": "R07-29-Loud Applause and Cheering",
+   "by": "Red Library",
+   "mood": "cheer",
+   "seconds": 8,
+   "bytes": 161325,
+   "sha256": "ae31a5f45bfe13bed403f9e01a92f8530392b64325ea073f53179d667a8c8fc0",
+   "source": "https://archive.org/details/Red_Library_Crowds_Applause"
+  },
+  {
+   "file": "sfx-cheer-2.mp3",
+   "title": "R04-57-Men Cheering",
+   "by": "Red Library",
+   "mood": "cheer",
+   "seconds": 8,
+   "bytes": 161325,
+   "sha256": "98c704354eeaecc51e16aa3d72bfad8d7e0caa3b8256c9574ff4a228588c3fda",
+   "source": "https://archive.org/details/Red_Library_Crowds_Men"
+  },
+  {
+   "file": "sfx-boo-1.mp3",
+   "title": "R08-34-Men Booing",
+   "by": "Red Library",
+   "mood": "boo",
+   "seconds": 8,
+   "bytes": 161325,
+   "sha256": "87980b292eb153e832744e862427fdf119f257232e905aa59d23e800ecef5bf3",
+   "source": "https://archive.org/details/Red_Library_Crowds_Men"
+  },
+  {
+   "file": "sfx-gong-1.mp3",
+   "title": "gong_01",
+   "by": "rubberduck",
+   "mood": "gong",
+   "seconds": 1.4,
+   "bytes": 29325,
+   "sha256": "615e98988195cfd60e930f92fc7bb3d33987b806e0a10737b7291339e0460587",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-explosion-1.mp3",
+   "title": "R09-53-Huge Explosion",
+   "by": "Red Library",
+   "mood": "explosion",
+   "seconds": 4.4,
+   "bytes": 88845,
+   "sha256": "be0d0b3c8830a3ad0a8a1942d930099c40cef5fab78b3a647489b6a831067fee",
+   "source": "https://archive.org/details/Red_Library_Explosions"
+  },
+  {
+   "file": "sfx-explosion-2.mp3",
+   "title": "R09-50-Explosion with Debris",
+   "by": "Red Library",
+   "mood": "explosion",
+   "seconds": 6,
+   "bytes": 121005,
+   "sha256": "efb69bd48374ac638dadde6a2d06c4e7bb6bb83e35e50d200d57409af9299921",
+   "source": "https://archive.org/details/Red_Library_Explosions"
+  },
+  {
+   "file": "sfx-thunder-1.mp3",
+   "title": "R30-28-Classic Thunder Clap",
+   "by": "Red Library",
+   "mood": "thunder",
+   "seconds": 8,
+   "bytes": 161325,
+   "sha256": "cd9cafdd0cb1a5e1eb877ebd11267843362a1c2aad8df5909ccf1003770d83bd",
+   "source": "https://archive.org/details/Red_Library_Nature_Rain"
+  },
+  {
+   "file": "sfx-thunder-2.mp3",
+   "title": "R30-29-Classic Thunder Clap",
+   "by": "Red Library",
+   "mood": "thunder",
+   "seconds": 2.9,
+   "bytes": 60045,
+   "sha256": "762fbabc40515cb0c5e783e13f26816101c712272bf43859d9b22f5616ea0f18",
+   "source": "https://archive.org/details/Red_Library_Nature_Rain"
+  },
+  {
+   "file": "sfx-hit-1.mp3",
+   "title": "R15-16-One Slap",
+   "by": "Red Library",
+   "mood": "hit",
+   "seconds": 0.5,
+   "bytes": 11085,
+   "sha256": "5a80de4517ccc0997ae14c6f49b2360a22e98214a0355eb656b72458f1d0dbcc",
+   "source": "https://archive.org/details/Red_Library_Fights"
+  },
+  {
+   "file": "sfx-hit-2.mp3",
+   "title": "R15-13-One Short Whack",
+   "by": "Red Library",
+   "mood": "hit",
+   "seconds": 2.3,
+   "bytes": 46605,
+   "sha256": "c5a100f45d091ff1a5470a79a2b6658ef6d25ad7e19672b54dde2655e3598548",
+   "source": "https://archive.org/details/Red_Library_Fights"
+  },
+  {
+   "file": "sfx-gunshot-1.mp3",
+   "title": "R11-59-Rifle Shot",
+   "by": "Red Library",
+   "mood": "gunshot",
+   "seconds": 1.6,
+   "bytes": 33165,
+   "sha256": "effec9ec4bdb133d405e560a3d935386b61a94afd6e5946159147ac2982e0159",
+   "source": "https://archive.org/details/Red_Library_Guns_Misc"
+  },
+  {
+   "file": "sfx-gunshot-2.mp3",
+   "title": "R11-57-Shotgun Blast",
+   "by": "Red Library",
+   "mood": "gunshot",
+   "seconds": 2.4,
+   "bytes": 48525,
+   "sha256": "feb507ccb36e2a8afb6c4c4ba0e2d0f610a82db40962eac9cfbfc9210b316d01",
+   "source": "https://archive.org/details/Red_Library_Guns_Misc"
+  },
+  {
+   "file": "sfx-knock-1.mp3",
+   "title": "R09-18-Knocking on DOor",
+   "by": "Red Library",
+   "mood": "knock",
+   "seconds": 1.5,
+   "bytes": 32205,
+   "sha256": "ab58886897ab6dd047e5b0179834f6bbed819b5dc65c87af9f08e7bc0c8bc8bf",
+   "source": "https://archive.org/details/Red_Library_Doors"
+  },
+  {
+   "file": "sfx-door-1.mp3",
+   "title": "R09-01-Metal Door Slam",
+   "by": "Red Library",
+   "mood": "door",
+   "seconds": 1.5,
+   "bytes": 32205,
+   "sha256": "c3b6b45003f8f4357477855210b1657ec3c5354218e354a6e1fcedb477da0bef",
+   "source": "https://archive.org/details/Red_Library_Doors"
+  },
+  {
+   "file": "sfx-glass-1.mp3",
+   "title": "R28-11-Glass Windows Break",
+   "by": "Red Library",
+   "mood": "glass",
+   "seconds": 1.9,
+   "bytes": 38925,
+   "sha256": "4bbcb33ffc7d6d0e48d48f2bfc538f15cdf3c510d741e8c5efb7b7d3fca905ed",
+   "source": "https://archive.org/details/Red_Library_Crashes"
+  },
+  {
+   "file": "sfx-phone-1.mp3",
+   "title": "R04-27-One Single Telephone Ring",
+   "by": "Red Library",
+   "mood": "phone",
+   "seconds": 3.0,
+   "bytes": 60045,
+   "sha256": "85f8b66017e934f96d8b42a16ca2153a916e60fa36242ac671813cfbe1377a61",
+   "source": "https://archive.org/details/Red_Library_Communications"
+  },
+  {
+   "file": "sfx-horn-1.mp3",
+   "title": "R12-45-Car Horn Beeps",
+   "by": "Red Library",
+   "mood": "horn",
+   "seconds": 1.5,
+   "bytes": 30765,
+   "sha256": "7f855aac1a9c7f789a9728066a85d00b9466e431f33121028137f1e184cc5c87",
+   "source": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+  },
+  {
+   "file": "sfx-horn-2.mp3",
+   "title": "R18-31-Old Car Ahooga Horn",
+   "by": "Red Library",
+   "mood": "horn",
+   "seconds": 4,
+   "bytes": 81165,
+   "sha256": "34510bacad6e7b133aeb16a4cf7f56ec27da7d528f5ff44e33927553042ed8d1",
+   "source": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+  },
+  {
+   "file": "sfx-dog-1.mp3",
+   "title": "R01-52-Large Dog Barking",
+   "by": "Red Library",
+   "mood": "dog",
+   "seconds": 5,
+   "bytes": 101325,
+   "sha256": "d5ea52761fc3e7e78541ea72467b12879e926f4631cf51081f722246d24d2e37",
+   "source": "https://archive.org/details/Red_Library_Animals_Dogs"
+  },
+  {
+   "file": "sfx-rain-1.mp3",
+   "title": "R22-25-General Rain",
+   "by": "Red Library",
+   "mood": "rain",
+   "seconds": 8.8,
+   "bytes": 177165,
+   "sha256": "8f922e12c4f27a0fc3016d756a9c6bff9e2d38dd8cea473534f213233642d81f",
+   "source": "https://archive.org/details/Red_Library_Nature_Rain"
+  },
+  {
+   "file": "sfx-wind-1.mp3",
+   "title": "R22-19-Burst of Whistling Wind",
+   "by": "Red Library",
+   "mood": "wind",
+   "seconds": 10,
+   "bytes": 201165,
+   "sha256": "7eefc3d8baba144d8b766a20782b89751bd666c37ebce4d1b5ddf2ca80920160",
+   "source": "https://archive.org/details/Red_Library_Nature_Wind"
+  }
+ ]
+}

@@ -125,3 +125,48 @@ The list is `film.json`. Same source, licence and changes as above.
 | [Kings Trailer](kings-trailer.mp3) |  |
 | [Rulers of Our Lands](rulers-of-our-lands.mp3) | Rafael Krux |
 | [Overture](overture.mp3) |  |
+
+# Sound effects
+
+The list is `sounds.json`. Published as CC0 1.0 by their sources ([Red Library](https://archive.org/search?query=identifier%3ARed_Library*), [100 CC0 SFX](https://opengameart.org/content/100-cc0-sfx)); the others are synthesized. Changed here: trimmed, faded out, at a matching loudness.
+
+| Sound | Kind | By |
+|---|---|---|
+| [Synthesized ting](sfx-ting-1.mp3) | ting |  |
+| [Synthesized ting](sfx-ting-2.mp3) | ting |  |
+| [bell_01](sfx-bell-1.mp3) | bell | rubberduck |
+| [bell_02](sfx-bell-2.mp3) | bell | rubberduck |
+| [R09-11-Door Bell](sfx-bell-3.mp3) | bell | Red Library |
+| [Synthesized whoosh](sfx-whoosh-1.mp3) | whoosh |  |
+| [Synthesized whoosh](sfx-whoosh-2.mp3) | whoosh |  |
+| [plop_01](sfx-pop-1.mp3) | pop | rubberduck |
+| [plop_02](sfx-pop-2.mp3) | pop | rubberduck |
+| [spring_01](sfx-boing-1.mp3) | boing | rubberduck |
+| [spring_05](sfx-boing-2.mp3) | boing | rubberduck |
+| [switch_01](sfx-click-1.mp3) | click | rubberduck |
+| [R02-06-Medium Crowd Applause](sfx-applause-1.mp3) | applause | Red Library |
+| [R02-07-Steady Applause Medium Crowd](sfx-applause-2.mp3) | applause | Red Library |
+| [R08-26-Crowd Applauding](sfx-applause-3.mp3) | applause | Red Library |
+| [R07-37-Men and Women Laughing Merrily](sfx-laugh-1.mp3) | laugh | Red Library |
+| [R15-82-Men Laughing Heartily](sfx-laugh-2.mp3) | laugh | Red Library |
+| [R07-29-Loud Applause and Cheering](sfx-cheer-1.mp3) | cheer | Red Library |
+| [R04-57-Men Cheering](sfx-cheer-2.mp3) | cheer | Red Library |
+| [R08-34-Men Booing](sfx-boo-1.mp3) | boo | Red Library |
+| [gong_01](sfx-gong-1.mp3) | gong | rubberduck |
+| [R09-53-Huge Explosion](sfx-explosion-1.mp3) | explosion | Red Library |
+| [R09-50-Explosion with Debris](sfx-explosion-2.mp3) | explosion | Red Library |
+| [R30-28-Classic Thunder Clap](sfx-thunder-1.mp3) | thunder | Red Library |
+| [R30-29-Classic Thunder Clap](sfx-thunder-2.mp3) | thunder | Red Library |
+| [R15-16-One Slap](sfx-hit-1.mp3) | hit | Red Library |
+| [R15-13-One Short Whack](sfx-hit-2.mp3) | hit | Red Library |
+| [R11-59-Rifle Shot](sfx-gunshot-1.mp3) | gunshot | Red Library |
+| [R11-57-Shotgun Blast](sfx-gunshot-2.mp3) | gunshot | Red Library |
+| [R09-18-Knocking on DOor](sfx-knock-1.mp3) | knock | Red Library |
+| [R09-01-Metal Door Slam](sfx-door-1.mp3) | door | Red Library |
+| [R28-11-Glass Windows Break](sfx-glass-1.mp3) | glass | Red Library |
+| [R04-27-One Single Telephone Ring](sfx-phone-1.mp3) | phone | Red Library |
+| [R12-45-Car Horn Beeps](sfx-horn-1.mp3) | horn | Red Library |
+| [R18-31-Old Car Ahooga Horn](sfx-horn-2.mp3) | horn | Red Library |
+| [R01-52-Large Dog Barking](sfx-dog-1.mp3) | dog | Red Library |
+| [R22-25-General Rain](sfx-rain-1.mp3) | rain | Red Library |
+| [R22-19-Burst of Whistling Wind](sfx-wind-1.mp3) | wind | Red Library |
