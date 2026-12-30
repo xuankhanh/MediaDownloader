@@ -1,0 +1,226 @@
+{
+ "version": 1,
+ "license": "CC0-1.0",
+ "tracks": [
+  {
+   "file": "sfx-pant-1.mp3",
+   "title": "Panting",
+   "by": "mikeask",
+   "mood": "pant",
+   "seconds": 2.3,
+   "bytes": 37242,
+   "sha256": "0cdc6c6a894a2a2a75be8b5aa9a2f65b90a23b920365ed372ae6870df2eeaf60",
+   "source": "https://opengameart.org/content/breathing-tired"
+  },
+  {
+   "file": "sfx-breath-1.mp3",
+   "title": "Breath out",
+   "by": "rubberduck",
+   "mood": "breath",
+   "seconds": 0.7,
+   "bytes": 11746,
+   "sha256": "b9e8a7182364389bdf9d6e1ff2d61a16d7397f4101197a2f5de20b983117f307",
+   "source": "https://opengameart.org/content/80-cc0-creature-sfx"
+  },
+  {
+   "file": "sfx-machinegun-1.mp3",
+   "title": "Machine gun",
+   "by": "Red Library",
+   "mood": "machinegun",
+   "seconds": 2.3,
+   "bytes": 37242,
+   "sha256": "2a61515b082104dce3df891f1e29c42aec3516a4b322e25bf9a7cbc078a067fa",
+   "source": "https://archive.org/search?query=identifier%3ARed_Library*"
+  },
+  {
+   "file": "sfx-thud-1.mp3",
+   "title": "Thud",
+   "by": "rubberduck",
+   "mood": "thud",
+   "seconds": 0.4,
+   "bytes": 7149,
+   "sha256": "8d37cca82236ed786d30b4947b233d238acfa4f8fa04480dc4b92110ab4527e5",
+   "source": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+  },
+  {
+   "file": "sfx-heartbeat-1.mp3",
+   "title": "Heartbeat",
+   "by": "bart",
+   "mood": "heartbeat",
+   "seconds": 1.8,
+   "bytes": 29719,
+   "sha256": "26c77963f91836c28515f9067b3960aaf6d24df009f6de530ada26529bf71257",
+   "source": "https://opengameart.org/content/heartbeat-sounds"
+  },
+  {
+   "file": "sfx-slash-1.mp3",
+   "title": "Slash",
+   "by": "rubberduck",
+   "mood": "slash",
+   "seconds": 0.3,
+   "bytes": 5895,
+   "sha256": "1426da36f06ae32c30ca67d604d6907054331c4912a133526e0923431087145e",
+   "source": "https://opengameart.org/content/80-cc0-rpg-sfx"
+  },
+  {
+   "file": "sfx-sword-1.mp3",
+   "title": "Sword drawn",
+   "by": "rubberduck",
+   "mood": "sword",
+   "seconds": 0.4,
+   "bytes": 7567,
+   "sha256": "44b095b72e088f1e083ea4fa255cc96b12da5b5190ed54df8c66250a6d7e0179",
+   "source": "https://opengameart.org/content/80-cc0-rpg-sfx"
+  },
+  {
+   "file": "sfx-creak-1.mp3",
+   "title": "Creak",
+   "by": "rubberduck",
+   "mood": "creak",
+   "seconds": 1.1,
+   "bytes": 18434,
+   "sha256": "8dfcab6314c5fd62e08cd885d8df8907723bb1268ac239a937c4597cc6949ec6",
+   "source": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+  },
+  {
+   "file": "sfx-clang-1.mp3",
+   "title": "Clang",
+   "by": "rubberduck",
+   "mood": "clang",
+   "seconds": 0.4,
+   "bytes": 7149,
+   "sha256": "ffc349716e74cd32a3655ba21df842c4a99675615afc98c9b9ae8c9bf3793192",
+   "source": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+  },
+  {
+   "file": "sfx-steps-1.mp3",
+   "title": "Footsteps",
+   "by": "rubberduck",
+   "mood": "steps",
+   "seconds": 1.5,
+   "bytes": 25957,
+   "sha256": "27266778255c1cde906fe44b305335c386542a9d477203a55762e3393ebc1647",
+   "source": "https://opengameart.org/content/100-cc0-sfx-2"
+  },
+  {
+   "file": "sfx-crack-1.mp3",
+   "title": "Crack",
+   "by": "rubberduck",
+   "mood": "crack",
+   "seconds": 0.5,
+   "bytes": 9239,
+   "sha256": "8e812ced18e07584994a6ef576fc566d2914c10451c11a9de50ed96a23cb4b5b",
+   "source": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+  },
+  {
+   "file": "sfx-zap-1.mp3",
+   "title": "Electric zap",
+   "by": "themightyglider",
+   "mood": "zap",
+   "seconds": 1.1,
+   "bytes": 18434,
+   "sha256": "1b9d8f7cad0f03f4c3d3014ed036e5c889c114b1c803353307526fe0b3052176",
+   "source": "https://opengameart.org/content/electric-buzz"
+  },
+  {
+   "file": "sfx-splash-1.mp3",
+   "title": "Water splash",
+   "by": "rubberduck",
+   "mood": "splash",
+   "seconds": 1.0,
+   "bytes": 17180,
+   "sha256": "a31121575d8137baa6f6efe01efb72c97f984e481f6858ff98932952e855b672",
+   "source": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx"
+  },
+  {
+   "file": "sfx-drip-1.mp3",
+   "title": "Dripping",
+   "by": "rubberduck",
+   "mood": "drip",
+   "seconds": 0.8,
+   "bytes": 14672,
+   "sha256": "a814c62ce4df9805b52c65efa895f8e7047b294011a01c196d2ff1a755b39b26",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-splat-1.mp3",
+   "title": "Splat",
+   "by": "rubberduck",
+   "mood": "splat",
+   "seconds": 0.5,
+   "bytes": 8821,
+   "sha256": "67fafbd61bda0312ea9212ee955e74b2b3fb32a9e806be82d366f98c80b7e1c6",
+   "source": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx"
+  },
+  {
+   "file": "sfx-gulp-1.mp3",
+   "title": "Gulp",
+   "by": "rubberduck",
+   "mood": "gulp",
+   "seconds": 0.4,
+   "bytes": 7985,
+   "sha256": "4b0fb1268aa1a957e36f5652c9f84dda1184d6f32ed0acfecea4f8541d3e11d9",
+   "source": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx"
+  },
+  {
+   "file": "sfx-bite-1.mp3",
+   "title": "Biting",
+   "by": "rubberduck",
+   "mood": "bite",
+   "seconds": 0.6,
+   "bytes": 10493,
+   "sha256": "f391fa48646421751e16a08115653a19570cc8964d792da7a52335b1ccfe37f5",
+   "source": "https://opengameart.org/content/80-cc0-creature-sfx"
+  },
+  {
+   "file": "sfx-sizzle-1.mp3",
+   "title": "Hiss",
+   "by": "rubberduck",
+   "mood": "sizzle",
+   "seconds": 2.6,
+   "bytes": 43093,
+   "sha256": "fe6510f1afe4312a4d2818c4d85a2fc95d679fc00c0562f13339688608e5ce38",
+   "source": "https://opengameart.org/content/100-cc0-sfx-2"
+  },
+  {
+   "file": "sfx-rattle-1.mp3",
+   "title": "Rattle",
+   "by": "rubberduck",
+   "mood": "rattle",
+   "seconds": 1.3,
+   "bytes": 21777,
+   "sha256": "418507a9b6603040ab888d7c07ece54ac8af63dec9cf322add898cd12059b3d6",
+   "source": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "file": "sfx-rumble-1.mp3",
+   "title": "Rumble",
+   "by": "rubberduck",
+   "mood": "rumble",
+   "seconds": 2.1,
+   "bytes": 33898,
+   "sha256": "c96e59584e258c6623b2d63ca7887c6a75c70cc420abc8eb1776b3e0fe41c65b",
+   "source": "https://opengameart.org/content/30-cc0-sfx-loops"
+  },
+  {
+   "file": "sfx-beep-1.mp3",
+   "title": "Beep",
+   "by": "rubberduck",
+   "mood": "beep",
+   "seconds": 0.5,
+   "bytes": 8821,
+   "sha256": "3aab04bfe9da877e73236340a12bdc551d8d5ec937bbc71efcc8991611db65d8",
+   "source": "https://opengameart.org/content/50-cc0-retro-synth-sfx"
+  },
+  {
+   "file": "sfx-snore-1.mp3",
+   "title": "Snoring",
+   "by": "rubberduck",
+   "mood": "snore",
+   "seconds": 2.5,
+   "bytes": 40586,
+   "sha256": "b4c863a0fd4dfe984a10980356886d513859c5e777f8e62a270086d1ba326cf1",
+   "source": "https://opengameart.org/content/80-cc0-creature-sfx"
+  }
+ ]
+}

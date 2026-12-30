@@ -170,3 +170,32 @@ The list is `sounds.json`. Published as CC0 1.0 by their sources ([Red Library](
 | [R01-52-Large Dog Barking](sfx-dog-1.mp3) | dog | Red Library |
 | [R22-25-General Rain](sfx-rain-1.mp3) | rain | Red Library |
 | [R22-19-Burst of Whistling Wind](sfx-wind-1.mp3) | wind | Red Library |
+
+## More sound effects
+
+The list is `sounds-2.json`, read by the versions after 1.13.9. Published as CC0 1.0 by their sources, on OpenGameArt; the machine gun is made of the rifle shot above. Changed here: joined, trimmed, at a matching loudness.
+
+| Sound | Kind | By | Source |
+|---|---|---|---|
+| [Panting](sfx-pant-1.mp3) | pant | mikeask | https://opengameart.org/content/breathing-tired |
+| [Breath out](sfx-breath-1.mp3) | breath | rubberduck | https://opengameart.org/content/80-cc0-creature-sfx |
+| [Machine gun](sfx-machinegun-1.mp3) | machinegun | Red Library | https://archive.org/search?query=identifier%3ARed_Library* |
+| [Thud](sfx-thud-1.mp3) | thud | rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx |
+| [Heartbeat](sfx-heartbeat-1.mp3) | heartbeat | bart | https://opengameart.org/content/heartbeat-sounds |
+| [Slash](sfx-slash-1.mp3) | slash | rubberduck | https://opengameart.org/content/80-cc0-rpg-sfx |
+| [Sword drawn](sfx-sword-1.mp3) | sword | rubberduck | https://opengameart.org/content/80-cc0-rpg-sfx |
+| [Creak](sfx-creak-1.mp3) | creak | rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx |
+| [Clang](sfx-clang-1.mp3) | clang | rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx |
+| [Footsteps](sfx-steps-1.mp3) | steps | rubberduck | https://opengameart.org/content/100-cc0-sfx-2 |
+| [Crack](sfx-crack-1.mp3) | crack | rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx |
+| [Electric zap](sfx-zap-1.mp3) | zap | themightyglider | https://opengameart.org/content/electric-buzz |
+| [Water splash](sfx-splash-1.mp3) | splash | rubberduck | https://opengameart.org/content/40-cc0-water-splash-slime-sfx |
+| [Dripping](sfx-drip-1.mp3) | drip | rubberduck | https://opengameart.org/content/100-cc0-sfx |
+| [Splat](sfx-splat-1.mp3) | splat | rubberduck | https://opengameart.org/content/40-cc0-water-splash-slime-sfx |
+| [Gulp](sfx-gulp-1.mp3) | gulp | rubberduck | https://opengameart.org/content/40-cc0-water-splash-slime-sfx |
+| [Biting](sfx-bite-1.mp3) | bite | rubberduck | https://opengameart.org/content/80-cc0-creature-sfx |
+| [Hiss](sfx-sizzle-1.mp3) | sizzle | rubberduck | https://opengameart.org/content/100-cc0-sfx-2 |
+| [Rattle](sfx-rattle-1.mp3) | rattle | rubberduck | https://opengameart.org/content/100-cc0-sfx |
+| [Rumble](sfx-rumble-1.mp3) | rumble | rubberduck | https://opengameart.org/content/30-cc0-sfx-loops |
+| [Beep](sfx-beep-1.mp3) | beep | rubberduck | https://opengameart.org/content/50-cc0-retro-synth-sfx |
+| [Snoring](sfx-snore-1.mp3) | snore | rubberduck | https://opengameart.org/content/80-cc0-creature-sfx |
