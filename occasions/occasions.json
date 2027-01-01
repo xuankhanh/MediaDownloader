@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "occasions": [
+    {
+      "id": "new-year", "yearly": true,
+      "from": "2026-12-31", "to": "2027-01-05",
+      "greeting": { "vi": "Chúc mừng năm mới {year}!", "en": "Happy New Year {year}!" },
+      "effects": [
+        { "kind": "burst", "colors": ["#FF4F81", "#FFC93C", "#7A4DFF", "#2EC4B6", "#FF7A2F"], "count": 46, "every": 0.8, "seconds": 14 },
+        { "kind": "fall", "colors": ["#FF4F81", "#FFC93C", "#7A4DFF", "#2EC4B6"], "count": 40, "size": 13, "speed": 1, "sway": 0.8, "spin": 1.2, "seconds": 13 },
+        { "kind": "decor", "images": ["hat-party.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-newyear.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "tet-2027",
+      "from": "2027-01-30", "to": "2027-02-14",
+      "greeting": { "vi": "Chúc mừng năm mới Đinh Mùi 2027! An khang thịnh vượng", "en": "Happy Lunar New Year 2027!" },
+      "effects": [
+        { "kind": "fall", "images": ["apricot.png", "peach.png", "apricot.png", "petal.png", "peach.png", "envelope.png"], "count": 45, "size": 34, "speed": 0.9, "sway": 1, "spin": 0.5, "seconds": 15 },
+        { "kind": "decor", "images": ["logo-tet.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-tet.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "valentine", "yearly": true,
+      "from": "2027-02-14", "to": "2027-02-14",
+      "greeting": { "vi": "Chúc mừng ngày Lễ Tình nhân 14/2!", "en": "Happy Valentine's Day!" },
+      "effects": [
+        { "kind": "rise", "images": ["heart.png", "heart-pink.png"], "count": 35, "size": 30, "speed": 0.8, "sway": 0.9, "seconds": 14 },
+        { "kind": "decor", "images": ["logo-heart.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-hearts.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "womens-day", "yearly": true,
+      "from": "2027-03-07", "to": "2027-03-08",
+      "greeting": { "vi": "Chúc mừng ngày Quốc tế Phụ nữ 8/3!", "en": "Happy International Women's Day!" },
+      "effects": [
+        { "kind": "rise", "images": ["bouquet.png"], "count": 7, "size": 58, "speed": 0.7, "sway": 0.6, "seconds": 14 },
+        { "kind": "fall", "images": ["rose.png", "petal.png", "rose-white.png", "petal.png"], "count": 38, "size": 32, "speed": 0.9, "sway": 1, "spin": 0.5, "seconds": 15 },
+        { "kind": "decor", "images": ["logo-bouquet.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-bouquet.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "hung-kings-2027",
+      "from": "2027-04-15", "to": "2027-04-16",
+      "greeting": { "vi": "Hướng về Giỗ Tổ Hùng Vương 10/3", "en": "Hung Kings' Commemoration Day" },
+      "effects": [
+        { "kind": "fall", "images": ["lotus.png", "petal.png"], "count": 24, "size": 34, "speed": 0.7, "sway": 0.8, "spin": 0.3, "seconds": 14 },
+        { "kind": "decor", "images": ["logo-festival.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-festival.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "reunification-day", "yearly": true,
+      "from": "2027-04-30", "to": "2027-05-01",
+      "greeting": { "vi": "Chúc mừng ngày 30/4 và Quốc tế Lao động 1/5!", "en": "Happy Reunification Day and Labour Day!" },
+      "effects": [
+        { "kind": "burst", "colors": ["#FF3B30", "#FFD21F", "#FF7A2F"], "count": 46, "every": 0.8, "seconds": 14 },
+        { "kind": "fall", "images": ["star.png"], "count": 24, "size": 22, "speed": 0.9, "sway": 0.7, "spin": 0.8, "seconds": 13 },
+        { "kind": "decor", "images": ["logo-flag.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-vietnam.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "childrens-day", "yearly": true,
+      "from": "2027-05-31", "to": "2027-06-01",
+      "greeting": { "vi": "Chúc mừng ngày Quốc tế Thiếu nhi 1/6!", "en": "Happy Children's Day!" },
+      "effects": [
+        { "kind": "rise", "images": ["balloon-red.png", "balloon-blue.png", "balloon-yellow.png"], "count": 24, "size": 44, "speed": 0.9, "sway": 0.8, "seconds": 15 },
+        { "kind": "decor", "images": ["hat-party.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-newyear.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "national-day", "yearly": true,
+      "from": "2027-09-01", "to": "2027-09-03",
+      "greeting": { "vi": "Chúc mừng Quốc khánh 2/9!", "en": "Happy National Day of Vietnam!" },
+      "effects": [
+        { "kind": "burst", "colors": ["#FF3B30", "#FFD21F", "#FF7A2F"], "count": 46, "every": 0.8, "seconds": 14 },
+        { "kind": "fall", "images": ["star.png"], "count": 24, "size": 22, "speed": 0.9, "sway": 0.7, "spin": 0.8, "seconds": 13 },
+        { "kind": "decor", "images": ["logo-flag.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-vietnam.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "mid-autumn-2027",
+      "from": "2027-09-14", "to": "2027-09-15",
+      "greeting": { "vi": "Trung thu vui vẻ!", "en": "Happy Mid-Autumn Festival!" },
+      "effects": [
+        { "kind": "rise", "images": ["lantern-red.png", "lantern-star.png"], "count": 20, "size": 44, "speed": 0.6, "sway": 0.8, "seconds": 15 },
+        { "kind": "decor", "images": ["logo-moon.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-moon.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "vietnamese-womens-day", "yearly": true,
+      "from": "2027-10-19", "to": "2027-10-20",
+      "greeting": { "vi": "Chúc mừng ngày Phụ nữ Việt Nam 20/10!", "en": "Happy Vietnamese Women's Day!" },
+      "effects": [
+        { "kind": "rise", "images": ["bouquet.png"], "count": 7, "size": 58, "speed": 0.7, "sway": 0.6, "seconds": 14 },
+        { "kind": "fall", "images": ["rose.png", "rose-white.png", "heart-pink.png"], "count": 38, "size": 30, "speed": 0.9, "sway": 1, "spin": 0.5, "seconds": 15 },
+        { "kind": "decor", "images": ["logo-bouquet.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-bouquet.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "teachers-day", "yearly": true,
+      "from": "2027-11-19", "to": "2027-11-20",
+      "greeting": { "vi": "Chúc mừng ngày Nhà giáo Việt Nam 20/11!", "en": "Happy Vietnamese Teachers' Day!" },
+      "effects": [
+        { "kind": "fall", "images": ["lotus.png", "rose.png", "star.png"], "count": 30, "size": 30, "speed": 0.8, "sway": 0.9, "spin": 0.4, "seconds": 15 },
+        { "kind": "decor", "images": ["hat-graduate.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-flowers.png"], "place": "header" }
+      ]
+    },
+    {
+      "id": "christmas", "yearly": true,
+      "from": "2027-12-18", "to": "2027-12-26",
+      "greeting": { "vi": "Chúc mừng Giáng sinh!", "en": "Merry Christmas!" },
+      "effects": [
+        { "kind": "fall", "images": ["snow.png", "snowflake.png", "snow.png"], "count": 80, "size": 26, "speed": 0.8, "sway": 0.8, "spin": 0.3, "seconds": 15 },
+        { "kind": "decor", "images": ["hat-santa.png"], "place": "logo" },
+        { "kind": "decor", "images": ["header-xmas.png"], "place": "header" }
+      ]
+    }
+  ],
+  "files": [
+    { "name": "apricot.png", "bytes": 8287, "sha256": "6d6e7e835ef4e06b582739c6b54e11c7a55ca04d1544c3afce596111f143d496" },
+    { "name": "balloon-blue.png", "bytes": 11573, "sha256": "b36388c2bbc78d9a7740246b4b0eede50ebed872cace5eef819865fcb4c58b7c" },
+    { "name": "balloon-red.png", "bytes": 11056, "sha256": "e22359b5596f575461840a8394d75c6f403082d823bdd226941072458b4d912c" },
+    { "name": "balloon-yellow.png", "bytes": 12096, "sha256": "65a8c24c9a187694d369c22727ddbde14adce7a8d715d89f1bd215d19081567c" },
+    { "name": "bouquet.png", "bytes": 12642, "sha256": "3e6a1742e95f495a42e418c3932467f2c0cd60e7fa320d229ae32cf0b46be6d5" },
+    { "name": "envelope.png", "bytes": 3006, "sha256": "7226aad69dc39a6e5cbe608b0bc6cf57034b685cd3b880440eefc4073e9df9b9" },
+    { "name": "hat-graduate.png", "bytes": 3743, "sha256": "56abad83499bf40d71fe5b1026423aac28ba0ebf49a2817a3a4accbf2a7a939d" },
+    { "name": "hat-party.png", "bytes": 2454, "sha256": "516372d9f728421bc49e0be1e1087d18709dcf435827ed828e78bcdce8703192" },
+    { "name": "hat-santa.png", "bytes": 4070, "sha256": "a5a13b995e4eb516d3abf2f679f60f75e2748170c78439ee93926a0d3f3d3e61" },
+    { "name": "header-bouquet.png", "bytes": 22005, "sha256": "3ddb7aac2d856006a03d28d92f43b73a5f856a4e91eb97e0603fe033d769b759" },
+    { "name": "header-festival.png", "bytes": 20331, "sha256": "dcf40b37200d8a440802caab045b8afe8c68a34bcecf821ab0633a36005ecf5a" },
+    { "name": "header-flowers.png", "bytes": 19571, "sha256": "de9db1d448ce78dd45c2bfc3949bef82cf094632b3af036026300c341ce9112e" },
+    { "name": "header-hearts.png", "bytes": 11601, "sha256": "02884efbb6d0fa7c64fe199e882d0e201525dfd310c206b4390698918ebec0c4" },
+    { "name": "header-moon.png", "bytes": 12301, "sha256": "6bcddd7e2176ae5afbef24152e28a07b27d1015b4542c12152c0fde9f7b1efac" },
+    { "name": "header-newyear.png", "bytes": 14260, "sha256": "cdfcc3a6bb63275f1980f28431fb703f374d04d39c0f0a273de166a5735ad102" },
+    { "name": "header-tet.png", "bytes": 32407, "sha256": "19ab3b9e00954a18337c360e8ec6fdf22acdf7168446e1c19489d20d1ca468fc" },
+    { "name": "header-vietnam.png", "bytes": 17666, "sha256": "9f236cee6d524e0f0be34a8ccc602b4703de528f3e1834896783ade45f8250cf" },
+    { "name": "header-xmas.png", "bytes": 18686, "sha256": "e5d751505f251b98620180a26a28017cadd0ce5c93887184f5346cd9b294b6d6" },
+    { "name": "heart.png", "bytes": 6452, "sha256": "b3bbfb9714fcec95c94992021df42e3dcb38325fef8559e156b631830bb252f4" },
+    { "name": "heart-pink.png", "bytes": 6208, "sha256": "984b7a6474343e70da827f7c0e861e769c3c71184ebf195262fcf38fca481767" },
+    { "name": "lantern-red.png", "bytes": 4177, "sha256": "99ec2b5be8ec31e9f4a07a5e07041a3d9d464f151285abc571d04bacb06244c4" },
+    { "name": "lantern-star.png", "bytes": 6329, "sha256": "75c89a5919128ed29ddb862cf436aaf609cd82d52a32285bbd4f76eb0ff7f610" },
+    { "name": "logo-bouquet.png", "bytes": 8844, "sha256": "6211952a48df8429719dce13d764b8ea9f667d128263147808634be019590552" },
+    { "name": "logo-festival.png", "bytes": 770, "sha256": "aebc1371fc61c5b6dc2b06e088947bbb5707b0df6c01516e06b74c715c7fee78" },
+    { "name": "logo-flag.png", "bytes": 1348, "sha256": "30f72e348e9e98c02420639240df9df3cd03a674fee198f2b36d99901117b951" },
+    { "name": "logo-flower.png", "bytes": 5654, "sha256": "98391707649ea3847038796a30a80a49131adcb929c83b554f44cd56883b3c22" },
+    { "name": "logo-heart.png", "bytes": 2536, "sha256": "fbfbc871ffb253ad385aae5092810d9d69b86b507cab1eab9b11df1e31d1de6b" },
+    { "name": "logo-moon.png", "bytes": 1545, "sha256": "d0b9bf318c9be530bee5ce233babaf49708fe78ad34a613f54678c4ceb5f0787" },
+    { "name": "logo-tet.png", "bytes": 5450, "sha256": "637e5ecc32eff7f476931f7512bb557327d57d61a1b5f107ae401a599743c7cd" },
+    { "name": "lotus.png", "bytes": 11235, "sha256": "e5922d9a239197d024e0d0b31f3d8900c4e13d2c12640b60b92c49ef85accd05" },
+    { "name": "peach.png", "bytes": 9435, "sha256": "96093856eb26dcda48fe5eeb3975265ae71c8149ad6e8340f30740fcfc88a271" },
+    { "name": "petal.png", "bytes": 5495, "sha256": "5ce33745605ac3ad8eb21a3192753fa163c5745c82ede704d472f303a7d84b5c" },
+    { "name": "rose.png", "bytes": 5086, "sha256": "0405048dd087ebea9b405218429bbdad4b676c025de2d14668bd9d389d9a213e" },
+    { "name": "rose-white.png", "bytes": 5081, "sha256": "a5e49d8ebd93bd456ec0c233f4cffb35f170bebf54f5ea4b9ed6fa6b15455352" },
+    { "name": "snow.png", "bytes": 12836, "sha256": "69a1b8176285f26f56070b0a689dd8ed50311955251e246e0de00de625ebf431" },
+    { "name": "snowflake.png", "bytes": 7276, "sha256": "fc0fc3169372f3ccf5277a441483c87371c8b5bd9adc070958adad332434dee4" },
+    { "name": "star.png", "bytes": 3472, "sha256": "9a06518b9d71811196b14ceee80ba2e68dd6942219755afed6d4faa5504740b2" }
+  ]
+}
